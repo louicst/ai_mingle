@@ -10,17 +10,17 @@ from tensorflow.keras.datasets import mnist
 # Afficher la forme des données
 print("x_train shape:", x_train.shape)  # (60000, 28, 28)
 print("y_train shape:", y_train.shape)  # (60000,)
+for i in range(10000, 10010) :
+    # Sélectionner un chiffre
+    index = i
+    image = x_train[index]
+    label = y_train[index]
 
-# Sélectionner un chiffre
-index = 0
-image = x_train[index]
-label = y_train[index]
+    # Afficher le label
+    print("Label :", label)
 
-# Afficher le label
-print("Label :", label)
-
-# Afficher l’image
-plt.imshow(image, cmap="gray")
-plt.title(f"Chiffre : {label}")
-plt.axis("off")
-plt.show()
+    # Afficher l’image
+    plt.imshow(image, cmap="gray")
+    plt.title(f"Chiffre : {label}")
+    plt.axis("off")
+    plt.show()
